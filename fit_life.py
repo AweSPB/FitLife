@@ -26,8 +26,7 @@ water_needed_ml = user_weight * WATER_PER_KG
 rounded_water_needed_ml = round(water_needed_ml, 1)
 
 # 4. Вывод красивого результата
-# TODO: Используй f-строку, чтобы вывести приветствие,
-# например: "Привет, Иван!"
+# TODO: Используй f-строку, чтобы вывести приветствие
 # TODO: Выведи возраст, ИМТ (округлённый до 1 знака) и норму воды.
 print(f"Отчёт для пользователя {user_name} ({user_age} г.)")
 print(f"Ваш Индекс Массы Тела = {rounded_bmi}")
