@@ -10,7 +10,20 @@ user_age = int(input("Сколько Вам лет? "))
 # TODO: Запроси рост (в метрах, например 1.75)
 # и сохрани в user_height (тип float)
 user_weight = float(input("Укажите Ваш вес в килограммах: "))
-user_height = float(input("Укажите Ваш рост в метрах, например 1.75: "))
+
+while True:
+    height_input = input("Укажите Ваш рост в метрах, например 1.75: ")
+    clean_input = height_input.strip().replace(',', '.')
+    
+    try:
+        user_height = float(clean_input)
+        if 0.5 <= user_height <= 3:
+            break
+        else:
+            print("Ошибка: рост должен быть от 0.8 до 3 метров. Попробуйте ещё раз.")
+    except ValueError:
+        print("Ошибка: введите число (например 1.75)")
+    
 
 # 3. Логика расчётов (Функции как «чёрный ящик»:
 # используем арифметику)
@@ -30,6 +43,5 @@ rounded_water_needed_ml = round(water_needed_ml, 1)
 # TODO: Выведи возраст, ИМТ (округлённый до 1 знака) и норму воды.
 print(f"Отчёт для пользователя {user_name} ({user_age} г.)")
 print(f"Ваш Индекс Массы Тела = {rounded_bmi}")
-print(f"Рекомендуемая норма воды: {rounded_water_needed_ml} л в день")
-print()
+print(f"Рекомендуемая норма воды: {rounded_water_needed_ml} л в день:\n")
 print("Расчёт окончен. Будьте здоровы!")
