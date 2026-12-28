@@ -14,16 +14,15 @@ user_weight = float(input("Укажите Ваш вес в килограмма�
 while True:
     height_input = input("Укажите Ваш рост в метрах, например 1.75: ")
     clean_input = height_input.strip().replace(',', '.')
-    
     try:
         user_height = float(clean_input)
         if 0.5 <= user_height <= 3:
             break
         else:
-            print("Ошибка: рост должен быть от 0.8 до 3 метров. Попробуйте ещё раз.")
+            print("Ошибка: рост должен быть от 0.8 до 3 метров." \
+            " Попробуйте ещё раз.")
     except ValueError:
         print("Ошибка: введите число (например 1.75)")
-    
 
 # 3. Логика расчётов (Функции как «чёрный ящик»:
 # используем арифметику)
